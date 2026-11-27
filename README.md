@@ -2,7 +2,7 @@
 
 An IoT-based monitoring system for strawberry cultivation. The system was developed as a student project for monitoring soil conditions and temperature in strawberry fields and greenhouses.
 
-The project measures:
+The system measures:
 
 - Soil moisture
 - Air temperature
